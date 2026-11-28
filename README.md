@@ -1,2 +1,5 @@
-# Pizdosski-updates
-Public version information for the Pizdosski alpha
+# Обновления закрытой альфы Pizdosski
+
+Unity проверяет `version.json` при запуске. Поле `latestVersion` обновляется после публикации очередного ZIP, а `updateUrl` ведёт на инструкцию для тестеров.
+
+ZIP выдаёт организатор тестирования.
